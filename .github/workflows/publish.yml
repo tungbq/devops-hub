@@ -1,4 +1,4 @@
-name: Publish hub.tungbq.dev
+name: Publish devopshub.tungbq.dev
 
 on:
   push:
